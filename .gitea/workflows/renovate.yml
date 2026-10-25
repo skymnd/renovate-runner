@@ -16,6 +16,7 @@ jobs:
           RENOVATE_ENDPOINT: ${{ vars.RENOVATE_ENDPOINT }}
           RENOVATE_PLATFORM: gitea
           RENOVATE_AUTODISCOVER: "true"
+          RENOVATE_AUTODISCOVER_NAMESPACES: '["md"]'
           RENOVATE_DRY_RUN: full
 
         run: |
@@ -24,5 +25,6 @@ jobs:
             -e RENOVATE_ENDPOINT \
             -e RENOVATE_PLATFORM \
             -e RENOVATE_AUTODISCOVER \
+            -e RENOVATE_AUTODISCOVER_NAMESPACES \
             -e RENOVATE_DRY_RUN \
             renovate/renovate:latest
