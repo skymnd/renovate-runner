@@ -18,7 +18,6 @@ jobs:
           RENOVATE_AUTODISCOVER: "true"
           RENOVATE_AUTODISCOVER_NAMESPACES: '["home"]'
           RENOVATE_DRY_RUN: full
-          LOG_LEVEL: debug
 
         run: |
           docker run --rm \
@@ -28,5 +27,4 @@ jobs:
             -e RENOVATE_AUTODISCOVER \
             -e RENOVATE_AUTODISCOVER_NAMESPACES \
             -e RENOVATE_DRY_RUN \
-            -e LOG_LEVEL \
             renovate/renovate:latest
