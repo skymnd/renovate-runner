@@ -17,7 +17,6 @@ jobs:
           RENOVATE_PLATFORM: gitea
           RENOVATE_AUTODISCOVER: "true"
           RENOVATE_AUTODISCOVER_NAMESPACES: '["home"]'
-          RENOVATE_DRY_RUN: full
 
         run: |
           docker run --rm \
@@ -26,5 +25,4 @@ jobs:
             -e RENOVATE_PLATFORM \
             -e RENOVATE_AUTODISCOVER \
             -e RENOVATE_AUTODISCOVER_NAMESPACES \
-            -e RENOVATE_DRY_RUN \
             renovate/renovate:latest
