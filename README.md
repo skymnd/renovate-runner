@@ -11,6 +11,9 @@ Set these in the repository's **Settings → Actions → Secrets** or **Variable
 | `RENOVATE_TOKEN` | Secret | Gitea access token Renovate uses to discover repositories and open/update branches and pull requests. |
 | `RENOVATE_GITHUB_COM_TOKEN` | Secret | GitHub token for looking up changelogs and release information on `github.com`; use a token with public repository read access. |
 | `RENOVATE_ENDPOINT` | Variable | Base URL of this Gitea instance's API, for example `https://gitea.example.com/api/v1`. |
+| `RENOVATE_LOG_LEVEL` | Optional variable | Renovate log verbosity: `trace`, `debug`, `info`, `warn`, `error`, or `fatal`. Defaults to `info` when unset. |
+
+Set `RENOVATE_LOG_LEVEL` under **Settings → Actions → Variables** to change the verbosity for the next run. For troubleshooting, `debug` is usually the most useful level.
 
 ## Creating or renewing tokens
 
