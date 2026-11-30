@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "local>home/renovate-config"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "fileMatch": ["^\\.gitea/workflows/renovate\\.yml$"],
+      "matchStrings": ["renovate/renovate:(?<currentValue>[^@\\s]+)(?:@(?<currentDigest>sha256:[a-fA-F0-9]+))?"],
+      "depNameTemplate": "renovate/renovate",
+      "datasourceTemplate": "docker"
+    }
   ]
 }
