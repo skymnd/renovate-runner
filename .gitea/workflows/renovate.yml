@@ -29,4 +29,4 @@ jobs:
             -e RENOVATE_PLATFORM \
             -e RENOVATE_AUTODISCOVER \
             -e RENOVATE_AUTODISCOVER_NAMESPACES \
-            renovate/renovate:latest
+            renovate/renovate:latest@sha256:fee4fdbe137e25cfaa5f4a53f6be4869afae9fd6e32dc94c8855554d8f020f89
