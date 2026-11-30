@@ -9,6 +9,7 @@
       "managerFilePatterns": ["/^\\.gitea/workflows/renovate\\.yml$/"],
       "matchStrings": ["renovate/renovate:(?<currentValue>[^@\\s]+)(?:@(?<currentDigest>sha256:[a-fA-F0-9]+))?"],
       "depNameTemplate": "renovate/renovate",
+      "autoReplaceStringTemplate": "renovate/renovate:{{{newValue}}}{{#if newDigest}}@{{{newDigest}}}{{/if}}",
       "datasourceTemplate": "docker"
     }
   ]
